@@ -6,7 +6,7 @@
 (() => {
   'use strict';
 
-  const MAIL = 'JakubDev@outlook.cz';
+  const MAIL = 'kocvara@jakubdev.net';
 
   const I18N = {
     cs: {
@@ -149,7 +149,7 @@
       gd_t1: 'Ochrana',
       gd_lead: 'Stručně a srozumitelně: jaké údaje od tebe dostávám, proč, jak dlouho je mám a jaká máš práva.',
       gd_h1: '1. Kdo údaje zpracovává',
-      gd_b1: '<p>Správcem osobních údajů je <b>Jakub Kočvara</b>, IČO 24611581, fyzická osoba podnikající podle živnostenského zákona (dále „já“). S čímkoli ohledně osobních údajů mi napiš na <a href="mailto:JakubDev@outlook.cz">JakubDev@outlook.cz</a>.</p>',
+      gd_b1: '<p>Správcem osobních údajů je <b>Jakub Kočvara</b>, IČO 24611581, fyzická osoba podnikající podle živnostenského zákona (dále „já“). S čímkoli ohledně osobních údajů mi napiš na <a href="mailto:kocvara@jakubdev.net">kocvara@jakubdev.net</a>.</p>',
       gd_h2: '2. Jaké údaje zpracovávám a proč',
       gd_b2: '<p><b>Kontaktní formulář a e-mail.</b> Jméno, e-mailová adresa a obsah zprávy. Používám je jen k tomu, abych ti odpověděl a případně připravil nabídku. Právním základem je jednání o smlouvě na tvou žádost (čl. 6 odst. 1 písm. b) GDPR) a můj oprávněný zájem odpovědět na dotaz (čl. 6 odst. 1 písm. f) GDPR).</p><p><b>Spolupráce.</b> Pokud spolu uzavřeme smlouvu, zpracovávám identifikační a fakturační údaje potřebné k jejímu plnění (čl. 6 odst. 1 písm. b) GDPR) a k plnění povinností podle daňových předpisů (čl. 6 odst. 1 písm. c) GDPR).</p><p><b>Technické údaje.</b> Při návštěvě webu hostingová služba automaticky zpracovává technické údaje, jako je IP adresa a typ prohlížeče, a měří rychlost načítání stránek. Důvodem je bezpečný a spolehlivý provoz webu (oprávněný zájem, čl. 6 odst. 1 písm. f) GDPR).</p>',
       gd_h3: '3. Jak dlouho údaje uchovávám',
@@ -159,7 +159,7 @@
       gd_h5: '5. Cookies',
       gd_b5: '<p>Sám na webu nepoužívám cookies ani reklamní či sledovací nástroje. Zvolený jazyk si pamatuje jen tvůj prohlížeč (localStorage) a nikam se neodesílá.</p>',
       gd_h6: '6. Tvoje práva',
-      gd_b6: '<p>Máš právo požadovat přístup ke svým údajům, jejich opravu nebo výmaz, omezení zpracování a přenositelnost údajů. Proti zpracování na základě oprávněného zájmu můžeš vznést námitku. Stačí napsat na <a href="mailto:JakubDev@outlook.cz">JakubDev@outlook.cz</a>, odpovím nejpozději do jednoho měsíce.</p><p>Pokud si myslíš, že s údaji nakládám v rozporu s předpisy, můžeš podat stížnost u Úřadu pro ochranu osobních údajů (<a href="https://uoou.gov.cz" target="_blank" rel="noopener">uoou.gov.cz</a>).</p><p>K automatizovanému rozhodování ani profilování nedochází.</p>',
+      gd_b6: '<p>Máš právo požadovat přístup ke svým údajům, jejich opravu nebo výmaz, omezení zpracování a přenositelnost údajů. Proti zpracování na základě oprávněného zájmu můžeš vznést námitku. Stačí napsat na <a href="mailto:kocvara@jakubdev.net">kocvara@jakubdev.net</a>, odpovím nejpozději do jednoho měsíce.</p><p>Pokud si myslíš, že s údaji nakládám v rozporu s předpisy, můžeš podat stížnost u Úřadu pro ochranu osobních údajů (<a href="https://uoou.gov.cz" target="_blank" rel="noopener">uoou.gov.cz</a>).</p><p>K automatizovanému rozhodování ani profilování nedochází.</p>',
       gd_date: 'Platné od 25. 10. 2026.',
       gd_t2: 'osobních údajů<span class="accent">.</span>',
       title_privacy: 'Ochrana osobních údajů | Jakub Kočvara',
@@ -360,7 +360,7 @@
       gd_t2: 'policy<span class="accent">.</span>',
       gd_lead: 'Short and clear: what data I receive from you, why, how long I keep it and what your rights are.',
       gd_h1: '1. Who processes your data',
-      gd_b1: '<p>The data controller is <b>Jakub Kočvara</b>, company ID (IČO) 24611581, a sole trader under Czech law ("I"). For anything regarding personal data, write to <a href="mailto:JakubDev@outlook.cz">JakubDev@outlook.cz</a>.</p>',
+      gd_b1: '<p>The data controller is <b>Jakub Kočvara</b>, company ID (IČO) 24611581, a sole trader under Czech law ("I"). For anything regarding personal data, write to <a href="mailto:kocvara@jakubdev.net">kocvara@jakubdev.net</a>.</p>',
       gd_h2: '2. What data I process and why',
       gd_b2: '<p><b>Contact form and e-mail.</b> Your name, e-mail address and the content of your message. I use them only to reply to you and, if relevant, prepare a quote. The legal basis is steps taken at your request before entering into a contract (Art. 6(1)(b) GDPR) and my legitimate interest in answering your enquiry (Art. 6(1)(f) GDPR).</p><p><b>Working together.</b> If we sign a contract, I process the identification and billing details needed to perform it (Art. 6(1)(b) GDPR) and to meet my obligations under tax law (Art. 6(1)(c) GDPR).</p><p><b>Technical data.</b> When you visit the site, the hosting service automatically processes technical data such as your IP address and browser type, and measures page load speed. The reason is safe and reliable operation of the site (legitimate interest, Art. 6(1)(f) GDPR).</p>',
       gd_h3: '3. How long I keep the data',
@@ -370,7 +370,7 @@
       gd_h5: '5. Cookies',
       gd_b5: '<p>I don\'t use cookies or any advertising or tracking tools on this site. Only your browser remembers the language you chose (localStorage); it is never sent anywhere.</p>',
       gd_h6: '6. Your rights',
-      gd_b6: '<p>You have the right to request access to your data, its correction or erasure, restriction of processing and data portability. You can object to processing based on legitimate interest. Just write to <a href="mailto:JakubDev@outlook.cz">JakubDev@outlook.cz</a> and I\'ll reply within one month at the latest.</p><p>If you believe I handle your data in breach of the rules, you can lodge a complaint with the Czech Office for Personal Data Protection (<a href="https://uoou.gov.cz" target="_blank" rel="noopener">uoou.gov.cz</a>).</p><p>There is no automated decision-making or profiling.</p>',
+      gd_b6: '<p>You have the right to request access to your data, its correction or erasure, restriction of processing and data portability. You can object to processing based on legitimate interest. Just write to <a href="mailto:kocvara@jakubdev.net">kocvara@jakubdev.net</a> and I\'ll reply within one month at the latest.</p><p>If you believe I handle your data in breach of the rules, you can lodge a complaint with the Czech Office for Personal Data Protection (<a href="https://uoou.gov.cz" target="_blank" rel="noopener">uoou.gov.cz</a>).</p><p>There is no automated decision-making or profiling.</p>',
       gd_date: 'Effective from 25 October 2026.',
       price_label: 'Pricing',
       price_title: 'What it costs',
