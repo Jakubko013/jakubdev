@@ -2,81 +2,143 @@
 <html lang="cs">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Stránka nenalezena — Jakub Kočvara</title>
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0a0b0d">
+<meta name="theme-color" content="#08080a">
+<meta name="color-scheme" content="dark">
 <!-- served by Netlify at any missing path, so every URL here is root-absolute -->
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" href="/icon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Barlow+Condensed:wght@400;500;600&family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css">
-<link rel="stylesheet" href="/fx/fx.css">
-<script>document.documentElement.classList.add('js');</script>
-<script src="/main.js" defer></script>
-<script type="module" src="/fx/fx.js"></script>
+<link rel="preload" href="/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/mona-sans-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+<script>(function(d){var c=d.documentElement.classList;c.add('js');try{if(localStorage.getItem('lang')==='en'){var l=d.createElement('link');l.rel='modulepreload';l.href='/js/i18n.js';d.head.appendChild(l);}}catch(e){}})(document);</script>
+<script type="module" src="/js/main.js"></script>
+
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="ballFill" cx="36%" cy="32%" r="72%">
+      <stop offset="0" stop-color="#FFF0B0"/>
+      <stop offset=".45" stop-color="#FFD23F"/>
+      <stop offset="1" stop-color="#C99A00"/>
+    </radialGradient>
+    <symbol id="ball" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="11.2" fill="url(#ballFill)"/>
+      <g fill="none" stroke="#6B4F00" stroke-opacity=".55" stroke-width=".9" stroke-linecap="round">
+        <path d="M12 12c.4-4.6 3.2-8 8-8.6"/><path d="M9.6 10.2c.9-4.2 3.6-7.4 7.4-8.6"/>
+        <path d="M12 12c-4.2-1.9-8.3-.9-10.9 2.6"/><path d="M13.2 14.4c-4-2.8-8.3-2.5-11.6.3"/>
+        <path d="M12 12c3.7 2.7 4.6 7 2.7 10.9"/><path d="M9.7 13.9c3.1 3.4 3.4 6.6 2.1 9.2"/>
+      </g>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="arrow-ne" viewBox="0 0 16 16"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="arrow-down" viewBox="0 0 16 16"><path d="M8 3v10M4 9l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="copy" viewBox="0 0 16 16"><rect x="5.5" y="5.5" width="8" height="8" rx="1.8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10.5 3.6V3.4c0-.9-.7-1.6-1.6-1.6H3.6c-.9 0-1.6.7-1.6 1.6v5.3c0 .9.7 1.6 1.6 1.6h.2" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+    <symbol id="check" viewBox="0 0 16 16"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
 
 <a class="skip" href="#main" data-i18n="skip">Přeskočit na obsah</a>
 
-<header class="site-header" id="siteHeader">
-  <a class="logo" href="/" aria-label="Jakub Kočvara"><span class="dot"></span><span>JAKUB<span class="logo-dim">.KOCVARA</span></span></a>
-  <nav class="site-nav" id="siteNav" aria-label="Hlavní navigace" data-i18n-aria="aria_nav">
-    <ul>
-      <li><a href="/o-mne.html" data-i18n="nav_about">O mně</a></li>
-      <li><a href="/sluzby.html" data-i18n="nav_services">Služby</a></li>
-      <li><a href="/reference.html" data-i18n="nav_refs">Reference</a></li>
-      <li><a class="nav-cta" href="/kontakt.html" data-i18n="nav_contact">Kontakt</a></li>
-    </ul>
-  </nav>
-  <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to English">EN</button>
-  <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="siteNav"><span></span><span></span><span></span></button>
+<header class="nav" data-nav>
+  <div class="nav__inner">
+    <a class="brand" href="/" aria-label="Jakub Kočvara, úvodní stránka" data-i18n-aria="aria_home">
+      <svg class="brand__ball" aria-hidden="true"><use href="#ball"/></svg>
+      <span class="brand__name">Jakub Kočvara</span>
+    </a>
+    <nav class="nav__links" aria-label="Hlavní navigace" data-i18n-aria="aria_nav">
+      <a href="/o-mne.html" data-i18n="nav_about">O mně</a>
+      <a href="/sluzby.html" data-i18n="nav_services">Služby</a>
+      <a href="/reference.html" data-i18n="nav_refs">Reference</a>
+      <a href="/kontakt.html" data-i18n="nav_contact">Kontakt</a>
+    </nav>
+    <button class="lang" id="langToggle" type="button" aria-label="Switch to English">EN</button>
+    <a class="btn btn--ball btn--sm nav__cta" href="/kontakt.html"><span data-i18n="nav_cta">Poptat web</span></a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle>
+      <span class="nav__toggle-label" data-i18n="menu_open">Menu</span><span class="nav__toggle-icon" aria-hidden="true"></span>
+    </button>
+  </div>
+  <div class="menu" id="menu" data-menu hidden>
+    <nav aria-label="Mobilní navigace" data-i18n-aria="aria_mnav">
+      <a href="/o-mne.html" data-i18n="nav_about">O mně</a>
+      <a href="/sluzby.html" data-i18n="nav_services">Služby</a>
+      <a href="/reference.html" data-i18n="nav_refs">Reference</a>
+      <a href="/kontakt.html" data-i18n="nav_contact">Kontakt</a>
+    </nav>
+    <a class="btn btn--ball" href="/kontakt.html"><span data-i18n="nav_cta">Poptat web</span><svg class="i" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
 </header>
 
 <main id="main" data-page="404">
 
-  <section class="page-hero page-hero--full">
-    <svg class="court" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <rect class="fade" x="260" y="230" width="1080" height="540" fill="rgba(247,245,239,.014)"/>
-      <rect class="draw" pathLength="1" x="260" y="230" width="1080" height="540" fill="none" stroke="rgba(247,245,239,.075)" stroke-width="2"/>
-      <path class="draw" pathLength="1" d="M620 230V770M980 230V770" stroke="rgba(247,245,239,.06)" stroke-width="2"/>
-      <path class="draw" pathLength="1" d="M800 150V850" stroke="rgba(247,245,239,.14)" stroke-width="2.5"/>
-    </svg>
-    <div class="grain" aria-hidden="true"></div>
-    <div class="page-hero-inner">
-      <p class="ph-eyebrow" data-i18n="nf_eyebrow">Chyba 404</p>
-      <h1 class="ph-title"><span data-i18n="nf_t1">Aut<span class="accent">.</span></span></h1>
-      <p class="ph-lead" data-i18n="nf_lead">Tahle stránka skončila mimo hřiště. Zkus to znovu z domovské stránky.</p>
-      <div class="ph-actions">
-        <a class="btn btn-primary" href="/"><span data-i18n="nf_btn">Zpět na hřiště</span> <span aria-hidden="true">→</span></a>
+  <section class="phero phero--404 phero--full" aria-labelledby="ph-title">
+    <div class="phero__light" aria-hidden="true"></div>
+    
+    <div class="container phero__inner">
+      <div class="phero__copy">
+        <p class="label mono phero__eyebrow"><span class="pip" aria-hidden="true"></span><span data-i18n="nf_eyebrow">Chyba 404</span></p>
+        <h1 class="display phero__title" id="ph-title"><span class="line" data-i18n="nf_t1">Aut<span class="dot">.</span></span></h1>
+        <p class="phero__lead" data-i18n="nf_lead">Tahle stránka skončila mimo hřiště. Zkus to znovu z domovské stránky.</p>
+        <div class="phero__actions"><a class="btn btn--ball btn--lg" href="/"><span data-i18n="nf_btn">Zpět na hřiště</span><svg class="i" aria-hidden="true"><use href="#arrow"/></svg></a></div>
       </div>
+      <div class="phero__art"><svg class="art-svg" viewBox="0 0 320 300" aria-hidden="true">
+        <rect x="40" y="20" width="200" height="264" fill="rgb(255 255 255 / .02)" stroke="rgb(255 255 255 / .6)" stroke-width="1.5"/>
+        <path d="M40 108h200M40 196h200" stroke="rgb(255 255 255 / .4)" stroke-width="1.2"/>
+        <path d="M28 152h224" stroke="#F2F1EC" stroke-width="5"/>
+        <circle cx="28" cy="152" r="4" fill="#FFD23F"/><circle cx="252" cy="152" r="4" fill="#FFD23F"/>
+        <path class="art-path" d="M110 250 Q 220 120 284 64" fill="none" stroke="#FFD23F" stroke-width="2.2" stroke-linecap="round" pathLength="1"/>
+        <circle cx="284" cy="64" r="16" fill="none" stroke="#FFD23F" stroke-opacity=".5"/>
+        <circle cx="284" cy="64" r="28" fill="none" stroke="#FFD23F" stroke-opacity=".25"/>
+        <use href="#ball" x="273" y="53" width="22" height="22"/>
+        <text x="262" y="112" font-family="Martian Mono, ui-monospace, monospace" font-size="14" letter-spacing="2" fill="#FFD23F" data-i18n="aut">AUT</text>
+      </svg></div>
+    </div>
+    <div class="strip" aria-hidden="true" data-strip>
+      <div class="strip__mesh"></div>
+      <div class="strip__glow"></div>
+      <div class="strip__tape"><div class="strip__track"><span>jakubdev.net</span><span data-i18n="tape_a">weby na míru</span><span>jakubdev.net</span><span data-i18n="tape_b">ručně, bez šablon</span><span>jakubdev.net</span><span data-i18n="tape_a">weby na míru</span><span>jakubdev.net</span><span data-i18n="tape_b">ručně, bez šablon</span><span>jakubdev.net</span><span data-i18n="tape_a">weby na míru</span><span>jakubdev.net</span><span data-i18n="tape_b">ručně, bez šablon</span><span>jakubdev.net</span><span data-i18n="tape_a">weby na míru</span><span>jakubdev.net</span><span data-i18n="tape_b">ručně, bez šablon</span><span>jakubdev.net</span><span data-i18n="tape_a">weby na míru</span><span>jakubdev.net</span><span data-i18n="tape_b">ručně, bez šablon</span></div></div>
+      <i class="strip__ant strip__ant--l"></i><i class="strip__ant strip__ant--r"></i>
     </div>
   </section>
 
 </main>
 
-<footer class="site-footer">
-  <div class="foot-grid">
-    <a class="logo" href="/" aria-label="Jakub Kočvara"><span class="dot"></span><span>JAKUB<span class="logo-dim">.KOCVARA</span></span></a>
-    <nav class="foot-nav" aria-label="Odkazy v patičce" data-i18n-aria="aria_foot">
-      <a href="/" data-i18n="nav_home">Domů</a>
-      <a href="/o-mne.html" data-i18n="nav_about">O mně</a>
-      <a href="/sluzby.html" data-i18n="nav_services">Služby</a>
-      <a href="/reference.html" data-i18n="nav_refs">Reference</a>
-      <a href="/kontakt.html" data-i18n="nav_contact">Kontakt</a>
-    </nav>
-    <a class="foot-mail" href="mailto:kocvara@jakubdev.net">kocvara@jakubdev.net</a>
-  </div>
-  <div class="foot-meta">
-    <span>© 2026 Jakub Kočvara · IČO: 24611581</span>
-    <a class="foot-legal" href="/ochrana-osobnich-udaju.html" data-i18n="nav_privacy">Ochrana osobních údajů</a>
-    <span data-i18n="f_note">postaveno ručně, řádek po řádku</span>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__col">
+        <p class="footer__claim" data-i18n="f_claim">Weby na míru pro sportovce, kluby a menší firmy z celého Česka.</p>
+        <p class="mono footer__note" data-i18n="f_note">postaveno ručně, řádek po řádku</p>
+      </div>
+      <nav class="footer__col" aria-label="Odkazy v patičce" data-i18n-aria="aria_foot">
+        <p class="mono footer__h" data-i18n="f_pages">Stránky</p>
+        <ul>
+          <li><a href="/" data-i18n="nav_home">Domů</a></li>
+          <li><a href="/o-mne.html" data-i18n="nav_about">O mně</a></li>
+          <li><a href="/sluzby.html" data-i18n="nav_services">Služby</a></li>
+          <li><a href="/reference.html" data-i18n="nav_refs">Reference</a></li>
+          <li><a href="/kontakt.html" data-i18n="nav_contact">Kontakt</a></li>
+        </ul>
+      </nav>
+      <div class="footer__col">
+        <p class="mono footer__h" data-i18n="nav_contact">Kontakt</p>
+        <ul>
+          <li><a href="mailto:kocvara@jakubdev.net">kocvara@jakubdev.net</a></li>
+          <li><a href="https://www.instagram.com/jakub_kocvara/" target="_blank" rel="noopener">Instagram @jakub_kocvara<span class="sr-only" data-i18n="newwin"> (otevře se v novém okně)</span></a></li>
+          <li class="mono footer__meta" data-i18n="f_ico">IČO 24611581 · neplátce DPH</li>
+        </ul>
+      </div>
+    </div>
+    <p class="wordmark" aria-hidden="true"><span>jakubdev</span><span class="dot">.</span><span>net</span></p>
+    <div class="footer__base mono">
+      <span>© 2026 Jakub Kočvara</span>
+      <a href="/ochrana-osobnich-udaju.html" data-i18n="nav_privacy">Ochrana osobních údajů</a>
+    </div>
   </div>
 </footer>
-
 </body>
 </html>
