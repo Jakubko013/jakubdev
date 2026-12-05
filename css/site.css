@@ -605,7 +605,7 @@ html[lang="en"] .hero__title { font-size: calc(var(--fs) * .86); }
   display: flex; align-items: baseline; justify-content: center;
   margin-top: clamp(56px, 8vw, 120px);
   font-stretch: 125%; font-weight: 800; letter-spacing: -.035em; line-height: .9;
-  font-size: min(13.2vw, 15rem);
+  font-size: min(13vw, 11.75rem);
   color: transparent;
   background: linear-gradient(180deg, rgb(242 241 236 / .5), rgb(242 241 236 / .07) 92%);
   -webkit-background-clip: text; background-clip: text;
@@ -613,6 +613,9 @@ html[lang="en"] .hero__title { font-size: calc(var(--fs) * .86); }
   user-select: none;
 }
 .wordmark .dot { width: .17em; height: .17em; margin: 0 .03em; }
+/* size the wordmark to the footer column, not the viewport: the column stops at 1320px, so vw sizing overflowed (and lost its text-clipped gradient) on wide screens */
+.footer > .container { container-type: inline-size; }
+@supports (font-size: 1cqi) { .wordmark { font-size: 14.2cqi; } }
 .footer__base { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 22px 0 28px; margin-top: clamp(16px, 2vw, 28px); border-top: 1px solid var(--line); font-size: 12.5px; letter-spacing: .06em; color: var(--fg-3); }
 .footer__base a:hover { color: var(--fg); }
 
